@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:restaurant_app/Core/routes/app_router.dart';
 import 'package:restaurant_app/Core/routes/app_routes.dart';
+import 'package:restaurant_app/Core/theme/app_colors.dart';
 
 class RestaurantApp extends StatelessWidget {
   const new({super.key});
@@ -19,7 +20,8 @@ class RestaurantApp extends StatelessWidget {
         supportedLocales: context.supportedLocales,
         locale: context.locale,
         theme: ThemeData(
-          scaffoldBackgroundColor: Colors.white
+          scaffoldBackgroundColor: AppColors.bgColor,
+          fontFamily: 'Montserrat',
         ),
         initialRoute: AppRoutes.bottomNavBarScreen,
         onGenerateRoute: AppRouter.onGenerateRoute,

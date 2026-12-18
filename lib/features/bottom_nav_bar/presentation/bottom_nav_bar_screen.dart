@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:restaurant_app/Core/theme/app_colors.dart';
 import 'package:restaurant_app/features/bottom_nav_bar/presentation/widgets/center_bottom.dart';
 import 'package:restaurant_app/features/bottom_nav_bar/presentation/widgets/nav_item.dart';
 
@@ -16,7 +18,7 @@ class _BottomNavBarScreenState extends State<BottomNavBarScreen> {
    void _select(int i) => setState(() => _index = i);
   
   final List<Widget> _pages = const [
-    Center(child: Text('Home')),
+    Center(child: Text('Home')),//  screens
     Center(child: Text('Explore')),
     Center(child: Text('Add')),
     Center(child: Text('Orders')),
@@ -26,18 +28,18 @@ class _BottomNavBarScreenState extends State<BottomNavBarScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: IndexedStack(
+      body: IndexedStack(  /// don't change indexedStack
         index: _index,
         children: _pages,
       ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(
-          color: Colors.white,
+          color: AppColors.bgColor,
           border: Border(top: BorderSide(color: Color(0xFFDDDDDD), width: 1.5)),
         ),
         child: SafeArea(
           child: SizedBox(
-            height: 70,
+            height: 70.h,
             child: Row(
               children: [
                 NavItem(icon: Icons.home, selected: _index == 0, onTap: () => _select(0)),

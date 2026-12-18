@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:restaurant_app/Core/theme/app_colors.dart';
 
 class NavItem extends StatelessWidget {
@@ -18,12 +19,12 @@ class NavItem extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(icon, size: 28, color: selected ? AppColors.mainColorOrange : AppColors.gray),
-            const SizedBox(height: 6),
+            Icon(icon, size: 28.sp, color: selected ? AppColors.mainColorOrange : AppColors.gray),
+            SizedBox(height: 6.h),
             AnimatedContainer(
               duration: const Duration(milliseconds: 200),
-              height: 3,
-              width: 48,
+              height: 3.h,
+              width: 48.w,
               color: selected ? AppColors.mainColorOrange : Colors.transparent,
             ),
           ],

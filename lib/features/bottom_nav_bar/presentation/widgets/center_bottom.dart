@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:restaurant_app/Core/theme/app_colors.dart';
 
 class CenterButton extends StatelessWidget {
@@ -12,8 +13,8 @@ class CenterButton extends StatelessWidget {
         child: GestureDetector(
           onTap: onTap,
           child: Container(
-            width: 50,
-            height: 50,
+            width: 50.w,
+            height: 50.h,
             decoration: const BoxDecoration(color: AppColors.mainColorOrange, shape: BoxShape.circle),
             child: const Icon(Icons.add, color: Colors.white, size: 30),
           ),
