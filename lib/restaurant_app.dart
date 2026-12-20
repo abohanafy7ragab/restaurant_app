@@ -25,6 +25,7 @@ class RestaurantApp extends StatelessWidget {
         ),
         initialRoute: AppRoutes.bottomNavBarScreen,
         onGenerateRoute: AppRouter.onGenerateRoute,
-      ));
+      ),
+    );
   }
 }
