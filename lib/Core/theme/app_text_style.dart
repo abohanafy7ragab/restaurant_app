@@ -337,5 +337,10 @@ class MahmoudStyles {
     fontWeight: FontWeight(600),
     color: AppColors.black,
   );
+  static TextStyle f16w700White = TextStyle(
+    fontSize: 16.sp,
+    fontWeight: FontWeight(700),
+    color: AppColors.bgColor,
+  );
 }
 

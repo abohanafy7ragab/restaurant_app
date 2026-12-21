@@ -23,7 +23,7 @@ class RestaurantApp extends StatelessWidget {
           scaffoldBackgroundColor: AppColors.bgColor,
           fontFamily: 'Montserrat',
         ),
-        initialRoute: AppRoutes.bottomNavBarScreen,
+        initialRoute: AppRoutes.signUPScreen,
         onGenerateRoute: AppRouter.onGenerateRoute,
       ));
   }

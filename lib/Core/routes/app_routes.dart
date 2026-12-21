@@ -1,3 +1,4 @@
 class AppRoutes {
   static const String bottomNavBarScreen = "bottom_nav_bar_screen";
+  static const String signUPScreen = "sign_up_screen";
 }
