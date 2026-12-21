@@ -11,6 +11,7 @@ class AppColors {
   static const Color gray81 = Color(0xff818181);
   static const Color gray88 = Color(0xff888888);
   static const Color grayAB = Color(0xffABABAB);
+  static const Color grayE3 = Color(0xffE3E3E3);
   static const Color borderColorGray = Color(0xff828282);
   static const Color gray79 = Color(0xff797979);
   static const Color bgColor = Color(0xffFFFFFF); // white 

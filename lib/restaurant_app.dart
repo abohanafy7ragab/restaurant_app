@@ -10,6 +10,8 @@ class RestaurantApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const appWeight = FontWeight.w600;
+    const style = TextStyle(fontWeight: appWeight);
     return ScreenUtilInit(
       designSize: const Size(375, 812),
       minTextAdapt: true,
@@ -22,6 +24,23 @@ class RestaurantApp extends StatelessWidget {
         theme: ThemeData(
           scaffoldBackgroundColor: AppColors.bgColor,
           fontFamily: 'Montserrat',
+          textTheme:  const TextTheme(
+            displayLarge: style,
+            displayMedium: style,
+            displaySmall: style,
+            headlineLarge: style,
+            headlineMedium: style,
+            headlineSmall: style,
+            titleLarge: style,
+            titleMedium: style,
+            titleSmall: style,
+            bodyLarge: style,
+            bodyMedium: style,
+            bodySmall: style,
+            labelLarge: style,
+            labelMedium: style,
+            labelSmall: style,
+          ),
         ),
         initialRoute: AppRoutes.signUPScreen,
         onGenerateRoute: AppRouter.onGenerateRoute,

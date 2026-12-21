@@ -88,13 +88,7 @@ class _FeildsContainerState extends State<FeildsContainer> {
                 return 'Email must contain a dot (.)';
               }
 
-              final emailRegex = RegExp(
-                r'^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9\-]+(\.[a-zA-Z0-9\-]+)*\.[a-zA-Z]{2,}$',
-              );
-
-              if (!emailRegex.hasMatch(email)) {
-                return 'Please enter a valid email';
-              }
+            
 
               return null;
             },
