@@ -3,9 +3,9 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:restaurant_app/Core/theme/app_colors.dart';
 import 'package:restaurant_app/features/bottom_nav_bar/presentation/widgets/center_bottom.dart';
 import 'package:restaurant_app/features/bottom_nav_bar/presentation/widgets/nav_item.dart';
+import 'package:restaurant_app/features/recipes/presentation/create_recipe_flow.dart';
 
 class BottomNavBarScreen extends StatefulWidget {
-
   const new({super.key});
 
   @override
@@ -15,22 +15,22 @@ class BottomNavBarScreen extends StatefulWidget {
 class _BottomNavBarScreenState extends State<BottomNavBarScreen> {
   int _index = 0;
 
-   void _select(int i) => setState(() => _index = i);
-  
-  final List<Widget> _pages = const [
-    Center(child: Text('Home')),//  screens
-    Center(child: Text('Explore')),
-    Center(child: Text('Add')),
-    Center(child: Text('Orders')),
-    Center(child: Text('Profile')),
-  ];
+  void _select(int i) => setState(() => _index = i);
 
   @override
   Widget build(BuildContext context) {
+    final pages = <Widget>[
+      const Center(child: Text('Home')),
+      const Center(child: Text('Explore')),
+      CreateRecipeFlow(onFinish: () => _select(0)),
+      const Center(child: Text('Orders')),
+      const Center(child: Text('Profile')),
+    ];
     return Scaffold(
-      body: IndexedStack(  /// don't change indexedStack
+      body: IndexedStack(
+        /// don't change indexedStack
         index: _index,
-        children: _pages,
+        children: pages,
       ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(
@@ -42,11 +42,27 @@ class _BottomNavBarScreenState extends State<BottomNavBarScreen> {
             height: 70.h,
             child: Row(
               children: [
-                NavItem(icon: Icons.home, selected: _index == 0, onTap: () => _select(0)),
-                NavItem(icon: Icons.explore, selected: _index == 1, onTap: () => _select(1)),
+                NavItem(
+                  icon: Icons.home,
+                  selected: _index == 0,
+                  onTap: () => _select(0),
+                ),
+                NavItem(
+                  icon: Icons.explore,
+                  selected: _index == 1,
+                  onTap: () => _select(1),
+                ),
                 CenterButton(onTap: () => _select(2)),
-                NavItem(icon: Icons.receipt_long, selected: _index == 3, onTap: () => _select(3)),
-                NavItem(icon: Icons.person, selected: _index == 4, onTap: () => _select(4)),
+                NavItem(
+                  icon: Icons.receipt_long,
+                  selected: _index == 3,
+                  onTap: () => _select(3),
+                ),
+                NavItem(
+                  icon: Icons.person,
+                  selected: _index == 4,
+                  onTap: () => _select(4),
+                ),
               ],
             ),
           ),
