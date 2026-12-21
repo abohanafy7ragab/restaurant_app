@@ -1,13 +1,14 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:restaurant_app/Core/routes/app_routes.dart';
 import 'package:restaurant_app/Core/theme/app_colors.dart';
 import 'package:restaurant_app/Core/theme/app_text_style.dart';
 import 'package:restaurant_app/Core/widgets/app_button.dart';
 
 class RegisterContainer extends StatelessWidget {
   final VoidCallback onTap;
-  const new({super.key,required this.onTap});
+  const new({super.key, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -17,41 +18,48 @@ class RegisterContainer extends StatelessWidget {
       padding: EdgeInsets.symmetric(horizontal: 24.w),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.only(
-          topLeft:Radius.circular(24.r),
-          topRight: Radius.circular(24.r)
+          topLeft: Radius.circular(24.r),
+          topRight: Radius.circular(24.r),
         ),
-        color: AppColors.bgColor
+        color: AppColors.bgColor,
       ),
       child: Column(
         children: [
           30.verticalSpace,
-          AppButton(text: "Register",onTap:onTap ,),
+          AppButton(text: "Register", onTap: onTap),
           22.verticalSpace,
           Row(
             children: [
-              Expanded(
-                child: Divider(color: AppColors.gray83, thickness: 1),
-              ),
+              Expanded(child: Divider(color: AppColors.gray83, thickness: 1)),
               Padding(
                 padding: EdgeInsets.symmetric(horizontal: 16.w),
                 child: Text(
                   'Or'.tr(),
-                  style: TextStyle(fontSize: 14.sp, fontWeight: FontWeight.w500),
+                  style: TextStyle(
+                    fontSize: 14.sp,
+                    fontWeight: FontWeight.w500,
+                  ),
                 ),
               ),
-              Expanded(
-                child: Divider(color: AppColors.gray83, thickness: 1),
-              ),
+              Expanded(child: Divider(color: AppColors.gray83, thickness: 1)),
             ],
           ),
           12.verticalSpace,
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text("Already have an account?".tr(),style: MahmoudStyles.f14w600Black,),
-              Text("Login".tr(),style: MahmoudStyles.f14w600Orange,)
+              Text(
+                "Already have an account?".tr(),
+                style: MahmoudStyles.f14w600Black,
+              ),
+              GestureDetector(
+                onTap: () {
+                  Navigator.pushNamed(context, AppRoutes.logInScreen);
+                },
+                child: Text("Login".tr(), style: MahmoudStyles.f14w600Orange),
+              ),
             ],
-          )
+          ),
         ],
       ),
     );
