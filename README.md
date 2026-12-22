@@ -1,19 +1,14 @@
-# restaurant_app
+#Splash Screen
 
-A new Flutter project.
+<img width="355" height="792" alt="image" src="https://github.com/user-attachments/assets/2d1fd62b-c151-4917-9552-480cf2e73ce8" />
 
-## Getting Started
+#Home Screen
 
-This project is a starting point for a Flutter application.
+<img width="353" height="782" alt="image" src="https://github.com/user-attachments/assets/ba4fb953-86dc-420d-8c04-be8a48dd0a8f" />
 
-A few resources to get you started if this is your first Flutter project:
+<img width="352" height="783" alt="image" src="https://github.com/user-attachments/assets/e02ebc24-1c5d-43b7-a25a-899222905004" />
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-run this commands first:
-flutter pub add flutter_screenutil
+
+
+
