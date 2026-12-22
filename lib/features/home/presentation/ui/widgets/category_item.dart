@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:restaurant_app/Core/theme/app_text_style.dart';
 
 class CategoryItem extends StatelessWidget {
   final void Function()? onTap;
@@ -32,14 +33,7 @@ class CategoryItem extends StatelessWidget {
             child: SvgPicture.asset(icon, width: 24.w, height: 24.h),
           ),
           12.verticalSpace,
-          Text(
-            label,
-            style: TextStyle(
-              fontSize: 14.sp,
-              fontWeight: FontWeight.w600,
-              color: Colors.black,
-            ),
-          ),
+          Text(label, style: NouraStyles.f14w600Black),
         ],
       ),
     );

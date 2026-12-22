@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:restaurant_app/Core/theme/app_colors.dart';
+// check that this matches your file name
+import 'package:restaurant_app/Core/theme/app_text_style.dart';
 
 class DailyRecipeCard extends StatelessWidget {
   const DailyRecipeCard({super.key});
@@ -24,14 +27,7 @@ class DailyRecipeCard extends StatelessWidget {
                   color: Color(0xffFF9B05),
                   borderRadius: BorderRadius.circular(50),
                 ),
-                child: Text(
-                  "Daily Recipe",
-                  style: TextStyle(
-                    color: Colors.white,
-                    fontSize: 10.sp,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
+                child: Text("Daily Recipe", style: NouraStyles.f10w700White),
               ),
             ),
             Positioned(
@@ -99,23 +95,17 @@ class DailyRecipeCard extends StatelessWidget {
                     Text.rich(
                       TextSpan(
                         text: 'by ',
-                        style: TextStyle(
-                          fontSize: 8.sp,
-                          fontWeight: FontWeight.w700,
-                        ),
+                        style: NouraStyles.f8w700White,
                         children: [
                           TextSpan(
                             text: 'Nadine Hettinger',
-                            style: TextStyle(
-                              fontSize: 8.sp,
-                              fontWeight: FontWeight.w700,
+                            style: NouraStyles.f8w700White.copyWith(
                               decoration: TextDecoration.underline,
-                              decorationColor: Colors.white,
+                              decorationColor: AppColors.bgColor,
                             ),
                           ),
                         ],
                       ),
-                      style: TextStyle(color: Colors.white, fontSize: 13),
                     ),
                   ],
                 ),
@@ -127,13 +117,7 @@ class DailyRecipeCard extends StatelessWidget {
                   color: Colors.white,
                   borderRadius: BorderRadius.circular(20),
                 ),
-                child: Text(
-                  'Italian', // change category here
-                  style: TextStyle(
-                    color: Color(0xffFF9B05),
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
+                child: Text('Italian', style: NouraStyles.f14w600Orange),
               ),
             ],
           ),
